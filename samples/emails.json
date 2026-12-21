@@ -1,0 +1,182 @@
+[
+  {
+    "absender": "sabine.keller@example.com",
+    "betreff": "Anfrage Einbauschrank Dachschräge",
+    "text": "Guten Tag, wir möchten im Schlafzimmer unter der Dachschräge einen Einbauschrank (ca. 3,20 m breit) einbauen lassen. Könnten Sie uns ein Angebot machen, und wann hätten Sie Zeit für ein Aufmaß? Viele Grüße, Sabine Keller",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "buchhaltung@holzhandel-sued.example.com",
+    "betreff": "Rechnung Nr. 2026-1184",
+    "text": "Sehr geehrte Damen und Herren, anbei erhalten Sie unsere Rechnung Nr. 2026-1184 über 1.248,60 € für die Lieferung Eichenleimholz vom 14.12.2026. Zahlbar innerhalb von 14 Tagen ohne Abzug. Mit freundlichen Grüßen, Holzhandel Süd",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "news@baumarkt-angebote.example.com",
+    "betreff": "Nur heute: 30 % auf alle Akkuschrauber!",
+    "text": "Sichern Sie sich jetzt unsere Weihnachtsdeals! 30 % Rabatt auf alle Akkuschrauber, nur solange der Vorrat reicht. Jetzt shoppen! Sie möchten keine Werbung mehr erhalten? Hier abmelden.",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "kanzlei@stb-mueller.example.org",
+    "betreff": "Terminbestätigung 08.01.2027",
+    "text": "Sehr geehrter Herr Beispiel, hiermit bestätigen wir Ihren Termin am 08.01.2027 um 10:00 Uhr in unserer Kanzlei. Bitte bringen Sie die Belege für das vierte Quartal mit. Mit freundlichen Grüßen, Steuerkanzlei Müller",
+    "erwartet": "Sonstiges"
+  },
+  {
+    "absender": "m.yilmaz@example.org",
+    "betreff": "Rechnung auf Firma möglich?",
+    "text": "Hallo, ich interessiere mich für drei Schreibtische nach Maß für mein Büro. Wäre es möglich, die Rechnung später auf meine Firma auszustellen? Und wie lange wäre die Lieferzeit? Gruß, Murat Yilmaz",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "support@konto-sicherheit-24.example.net",
+    "betreff": "Ihre Rechnung ist überfällig – Konto gesperrt",
+    "text": "Sehr geehrter Kunde, Ihre Rechnung ist überfällig und Ihr Konto wurde vorübergehend gesperrt. Bestätigen Sie jetzt Ihre Zugangsdaten über den folgenden Link, sonst wird Ihr Konto innerhalb von 24 Stunden endgültig gelöscht.",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "rechnung@stadtwerke-beispiel.example.net",
+    "betreff": "Ihre Stromrechnung Dezember 2026",
+    "text": "Guten Tag, Ihre Rechnung für den Abrechnungszeitraum Dezember 2026 steht in Ihrem Kundenkonto zum Download bereit. Rechnungsbetrag: 386,42 €. Der Betrag wird am 05.01.2027 per Lastschrift eingezogen. Ihre Stadtwerke",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "t.hoffmann@example.net",
+    "betreff": "Preis für neue Haustür?",
+    "text": "Hallo, was würde eine neue Haustür aus Eiche inklusive Einbau ungefähr kosten? Die alte Tür ist 1,01 x 2,10 m groß. Danke und Gruß, Tobias Hoffmann",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "felix.braun@example.com",
+    "betreff": "Bewerbung als Auszubildender zum Tischler",
+    "text": "Sehr geehrte Damen und Herren, hiermit bewerbe ich mich um einen Ausbildungsplatz als Tischler ab September 2027. Meinen Lebenslauf und meine Zeugnisse finden Sie im Anhang. Mit freundlichen Grüßen, Felix Braun",
+    "erwartet": "Sonstiges"
+  },
+  {
+    "absender": "gewinn@glueckspost.example.org",
+    "betreff": "Herzlichen Glückwunsch! Sie haben gewonnen",
+    "text": "Sie wurden als Gewinner eines E-Bikes im Wert von 2.999 € ausgewählt! Klicken Sie jetzt hier und geben Sie Ihre Adresse ein, um Ihren Gewinn innerhalb von 24 Stunden einzulösen.",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "mahnwesen@beschlaege-direkt.example.org",
+    "betreff": "Zahlungserinnerung zu Rechnung 55231",
+    "text": "Sehr geehrte Kundin, sehr geehrter Kunde, leider konnten wir zu unserer Rechnung 55231 vom 20.11.2026 über 214,90 € noch keinen Zahlungseingang feststellen. Bitte überweisen Sie den Betrag innerhalb von 7 Tagen. Beschläge Direkt GmbH",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "info@cafe-lindenhof.example.com",
+    "betreff": "Theke für unser Café",
+    "text": "Sehr geehrte Damen und Herren, für unser Café suchen wir eine neue Theke mit Glasvitrine. Fertigen Sie so etwas an? Wir würden uns über ein unverbindliches Angebot freuen. Mit freundlichen Grüßen, Team Café Lindenhof",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "marketing@seo-boost.example.com",
+    "betreff": "Mehr Kunden für Ihre Schreinerei – Platz 1 in den Suchergebnissen",
+    "text": "Hallo, Ihre Website wird kaum gefunden! Mit unserem SEO-Paket landen Sie garantiert auf Platz 1 – schon ab 49 € im Monat. Antworten Sie einfach auf diese Mail für eine kostenlose Analyse.",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "familie.krause@example.org",
+    "betreff": "Danke für die tolle Arbeit!",
+    "text": "Hallo zusammen, die neue Küche ist wunderschön geworden, vielen Dank! Die Rechnung haben wir heute überwiesen. Wir empfehlen Sie gern weiter. Familie Krause",
+    "erwartet": "Sonstiges"
+  },
+  {
+    "absender": "service@werkzeug-profi.example.com",
+    "betreff": "Gutschrift zu Ihrer Rücksendung",
+    "text": "Hallo, wir haben Ihre Rücksendung zur Bestellung 88-4471 erhalten und Ihnen eine Gutschrift über 89,99 € ausgestellt. Die Gutschrift finden Sie im Anhang. Ihr Werkzeug-Profi-Team",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "petra.schulz@example.com",
+    "betreff": "Terminanfrage Treppenrenovierung",
+    "text": "Guten Morgen, unsere Holztreppe mit 14 Stufen müsste abgeschliffen und neu lackiert werden. Hätten Sie im Februar einen Termin frei, und was kostet das ungefähr? Petra Schulz",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "newsletter@moebel-trends.example.net",
+    "betreff": "Newsletter Dezember: Die Wohntrends 2027",
+    "text": "Entdecken Sie die Wohntrends 2027: Naturholz, warme Farben und Rattan. Jetzt in unserem Online-Magazin lesen. Sie erhalten diesen Newsletter, weil Sie sich angemeldet haben.",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "abrechnung@mobilfunk-beispiel.example.net",
+    "betreff": "Ihre Mobilfunkrechnung ist da",
+    "text": "Guten Tag, Ihre Rechnung für Dezember über 34,99 € ist in Ihrem Kundenkonto abrufbar. Der Betrag wird wie gewohnt von Ihrem Konto abgebucht.",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "hausverwaltung@wohnbau-mitte.example.net",
+    "betreff": "Angebot Wohnungstüren – 12 Einheiten",
+    "text": "Sehr geehrte Damen und Herren, für ein Mehrfamilienhaus suchen wir einen Betrieb, der 12 Wohnungstüren austauscht. Bitte senden Sie uns bis Ende Januar ein Angebot. Freundliche Grüße, Hausverwaltung Wohnbau Mitte",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "procurement@global-trade-intl.example.com",
+    "betreff": "Large order inquiry / Großbestellung",
+    "text": "Dear Sir, we want to order 5000 wooden chairs urgently. Please send your bank details and a pro forma invoice today. Payment will be made by advance check. Regards, Purchasing Department",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "martin.geselle@example.net",
+    "betreff": "Urlaubsantrag 27.–31.01.",
+    "text": "Hallo Chef, ich würde gern vom 27. bis 31. Januar Urlaub nehmen. Passt das bei der Auftragslage? Gruß, Martin",
+    "erwartet": "Sonstiges"
+  },
+  {
+    "absender": "kanzlei@stb-mueller.example.org",
+    "betreff": "Honorarrechnung Jahresabschluss 2025",
+    "text": "Sehr geehrter Herr Beispiel, anbei unsere Honorarrechnung für die Erstellung des Jahresabschlusses 2025 über 1.890,00 € netto. Wir bitten um Überweisung bis zum 15.01.2027. Mit freundlichen Grüßen, Steuerkanzlei Müller",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "j.bauer@example.org",
+    "betreff": "Kleine Reparatur Fensterladen",
+    "text": "Hi, bei uns hängt ein Fensterladen schief und lässt sich nicht mehr schließen. Machen Sie auch so kleine Reparaturen? Wenn ja, wann könnten Sie vorbeikommen? Jonas Bauer",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "info@kredit-sofort.example.org",
+    "betreff": "Kredit ohne Bonitätsprüfung – Zusage in 5 Minuten",
+    "text": "Sie brauchen schnell Geld? Bis zu 50.000 € Sofortkredit ohne Bonitätsprüfung und ohne Papierkram. Jetzt online beantragen und noch heute Geld auf dem Konto!",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "info@lack-und-farbe.example.com",
+    "betreff": "2. Mahnung – Rechnung 7712",
+    "text": "Sehr geehrte Damen und Herren, trotz unserer Zahlungserinnerung ist Rechnung 7712 über 512,30 € weiterhin offen. Wir berechnen eine Mahngebühr von 5,00 €. Bitte begleichen Sie den Gesamtbetrag umgehend. Lack & Farbe Großhandel",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "versand@holzhandel-sued.example.com",
+    "betreff": "Lieferavis: Ihre Bestellung kommt am Mittwoch",
+    "text": "Guten Tag, Ihre Bestellung 2026-1201 wird am Mittwoch zwischen 8 und 12 Uhr angeliefert. Bitte sorgen Sie für eine freie Zufahrt zur Werkstatt. Ihr Holzhandel Süd",
+    "erwartet": "Sonstiges"
+  },
+  {
+    "absender": "lisa.wagner@example.com",
+    "betreff": "Kurze Frage",
+    "text": "Hallo, bauen Sie auch Hochbetten für Kinderzimmer? Wir hätten gern eins mit Schreibtisch darunter. LG Lisa Wagner",
+    "erwartet": "Anfrage"
+  },
+  {
+    "absender": "werbung@druckerei-guenstig.example.net",
+    "betreff": "Visitenkarten ab 9,90 €",
+    "text": "Professionelle Visitenkarten, Flyer und Banner zu Tiefstpreisen. Jetzt bestellen und mit dem Code WINTER10 zusätzlich 10 % sparen.",
+    "erwartet": "Spam"
+  },
+  {
+    "absender": "noreply@versicherung-beispiel.example.net",
+    "betreff": "Beitragsabrechnung Betriebshaftpflicht 2027",
+    "text": "Guten Tag, der Jahresbeitrag für Ihre Betriebshaftpflichtversicherung 2027 beträgt 642,00 €. Die Abbuchung erfolgt zum 01.01.2027 von Ihrem hinterlegten Konto. Ihre Versicherung",
+    "erwartet": "Rechnung"
+  },
+  {
+    "absender": "info@tischler-innung.example.net",
+    "betreff": "Einladung zur Jahresversammlung 2027",
+    "text": "Liebe Mitglieder, wir laden Sie herzlich zur Jahresversammlung am 12. März 2027 ein. Die Tagesordnung folgt mit separater Post. Ihre Tischler-Innung",
+    "erwartet": "Sonstiges"
+  }
+]
