@@ -6,6 +6,8 @@ Sortiert eingehende E-Mails automatisch mit einer **lokalen KI** und meldet neue
 
 *English: Classifies incoming emails with a local LLM (n8n + Ollama) and sends a Telegram alert for new customer inquiries. Email content is never sent to a cloud AI.*
 
+![Demo: Drei Testmails werden automatisch als Anfrage, Rechnung und Spam sortiert](docs/demo.gif)
+
 ## Problem
 
 In einem kleinen Betrieb landet alles im selben Postfach: Anfragen, Rechnungen, Werbung und Spam. Neue Anfragen gehen unter oder werden zu spät beantwortet.
