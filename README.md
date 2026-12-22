@@ -37,7 +37,7 @@ flowchart LR
 
 - **Lokal:** Die KI läuft auf dem eigenen Rechner. Der Mailtext geht an keinen Cloud-Dienst.
 - **Keine KI-Kosten:** Es wird keine kostenpflichtige KI-API benutzt.
-- **Fehlermeldung:** Fällt etwas aus, versucht es der KI-Schritt bis zu dreimal. Danach meldet ein zweiter Workflow den Fehler per Telegram.
+- **Fehlermeldung:** Fällt etwas aus, versuchen es der KI-Schritt und die Telegram-Nachricht bis zu dreimal. Danach meldet ein zweiter Workflow den Fehler per Telegram.
 
 ## Ergebnisse
 

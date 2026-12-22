@@ -234,6 +234,8 @@
       "id": "f4e7f8e9-f0ad-4c3c-ab48-5395d191216d",
       "name": "Telegram Benachrichtigung",
       "webhookId": "4985b6f1-5fde-491c-be97-82c5980526ca",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
       "credentials": {
         "telegramApi": {
           "id": "R2op3cFA5yPKITnN",
