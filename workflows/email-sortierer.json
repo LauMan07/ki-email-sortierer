@@ -137,7 +137,9 @@
         0
       ],
       "id": "3530a847-d3a7-405d-9804-bf581f3c1abc",
-      "name": "KI Kategorie"
+      "name": "KI Kategorie",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000
     },
     {
       "parameters": {
@@ -358,9 +360,13 @@
   "active": true,
   "settings": {
     "executionOrder": "v1",
-    "binaryMode": "separate"
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "errorWorkflow": "LVwm5Ygh5IkY6rv2",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
   },
-  "versionId": "43a7e422-5283-42ec-9475-cd28a4e5ddb5",
+  "versionId": "0f63a4aa-1e69-408c-8dcc-c74712e57f9e",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "e6f1e6cbfb20f9797c3dfc74b4293ed6b3a6df0b39ee7d9c4e93ecc36cbc6713"
