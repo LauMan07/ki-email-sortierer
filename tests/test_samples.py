@@ -2,6 +2,7 @@ from scripts.send_samples import load_samples
 
 KATEGORIEN = ["Anfrage", "Rechnung", "Spam", "Sonstiges"]
 
+
 def test_anzahl():
     liste = load_samples("samples/emails.json")
     assert len(liste) == 30

@@ -18,7 +18,7 @@ def build_message(sample, an):
     msg = EmailMessage()
     msg["Subject"] = sample["betreff"]
     msg["From"] = sample["absender"]
-    msg["To"] = an 
+    msg["To"] = an
     msg.set_content(sample["text"])
     return msg
 
